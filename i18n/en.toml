@@ -153,3 +153,9 @@ other = "Toggle Sidebar"
 
 [website]
 other = "Website"
+
+[copyHeadingLink]
+other = "Copy link to this section"
+
+[copiedHeadingLink]
+other = "Link copied"

@@ -5,6 +5,7 @@ import '../stylesheets/style'
 import docReady from 'es6-docready'
 
 import { shuffle } from './helpers'
+import { initHeadingAnchors } from './heading-anchors'
 
 docReady(() => {
   const body = document.body
@@ -24,6 +25,11 @@ docReady(() => {
     import(/* webpackChunkName: "details-polyfill" */ './details-polyfill').then(
       ({ detailsPolyfill }) => detailsPolyfill(detailsElements)
     )
+  }
+
+  const headingAnchors = body.querySelectorAll('a.heading-anchor')
+  if (headingAnchors.length) {
+    initHeadingAnchors(headingAnchors)
   }
 
   let hasEmoji = body.classList.contains('has-emoji')
